@@ -12,6 +12,8 @@
 またインストールに必要な Braintree のアカウントを用意します
 * Braintree の Sandbox アカウント（[Braintree](https://www.braintreepayments.com/sandbox) のサイトから無料で取得できます）
 
+Sitecore Experience Platform 9.0.1 の環境似関しては、インストール開始前に「コントロールパネル」 > 「インデックスマネージャー」を利用して、すべてのインデックスを再構築（ rebuild ）してください。
+
 ## ファイルのダウンロード
 
 今回、インストールをするセットは `c:\deploy` のフォルダを作成して展開していきます。まず、Sitecore Experience Commerce 9.0 Initial Release のページから、Packages for On Premises 2018.01-2.0.254 のファイルをダウンロードしてして、c:\deploy フォルダに展開します。

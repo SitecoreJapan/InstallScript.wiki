@@ -1,5 +1,5 @@
-# インストール手順
-検証済みのバージョンは 9.0 update 1 ( 9.0.1 ) になります。
+# Sitecore XP0 インストール手順
+検証済みのバージョンは 9.0 update 1 ( 9.0.1 ) になります。また、XP0（スタンドアロンモード）のインストール手順となります。
 
 ## 環境を整える
 今回は以下の環境で構築をします。
@@ -9,7 +9,7 @@
 * IIS 10.0
 * .NET Framework 4.6
 
-設定の変更などで便利なので Visual Studio Code も入れておきましょう。
+設定の変更などで活用できる Visual Studio Code もインストールします。
 
 * [Visual Studio Code](https://code.visualstudio.com/download)
 
@@ -18,7 +18,7 @@
 * [Win64 OpenSSL v1.1.0g](http://slproweb.com/products/Win32OpenSSL.html)
 * [Web Platform Installer](https://www.microsoft.com/web/downloads/platform.aspx)
 
-Web Platform Installer をインストールした後、以下のモジュールをインストールします
+Web Platform Installer をインストールした後、以下のモジュールをインストールします。
 * URL Rewrite 2.1
 * Web Deploy 3.6 for Hosting
 
@@ -28,7 +28,7 @@ Solr のインストールに関しては PowerShell を利用してサービス
 * 作業フォルダ : c:\project\solr
 * コピーするファイル： [InstallSolr.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/solr/install-solr.ps1)
 
-スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.6.2 のサービス設定が完了します。なお、keytool.exe でエラーが出る場合は、Java の Home パスが設定されていない可能性があります。環境設定で Path に追加するので利用できます。
+スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.6.2 のサービス設定が完了します。なお、keytool.exe でエラーが出る場合は、Java の Home パスが設定されていない可能性があります。環境設定で Path に追加することでエラーを回避できます。
 
 ## Sitecore Install Framework のインストール
 
@@ -100,4 +100,7 @@ $SqlAdminPassword="pleasechangepassword"
 ```
 インスタンス名の変更をする必要がない場合は、上記の `$SqlAdminPassword` だけ変更するだけでインストールを実行できます。
 
-
+```
+PS C:\projects\sif> .\InstallScript.ps1
+```
+これでインストールが完了しました。

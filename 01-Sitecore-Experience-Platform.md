@@ -57,13 +57,16 @@ Script     1.1.0      SitecoreInstallFramework            {Export-WebDeployParam
 ## Sitecore Experience Platform 9.0.1
 パッケージを Web サイトからダウンロードします。
 * [Packages for XP Single](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/90/Sitecore_Experience_Platform_90_Update1.aspx)
-また、サンプルの Install スクリプトをダウンロードします。
+
+続いて、サンプルの Install スクリプトをダウンロードします。
 * [InstallScript.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/901/InstallScript.ps1)
+
 以下、ファイルを展開する場所に関しては `c:\projects\sif` を想定して記載していきます。  
 1. ダウンロードした `InstallScript.ps1` を `c:\projects\sif` にコピーします。
 2. Sitecore のパッケージを解凍して `c:\projects\sif` に展開します
 3. 展開したファイルのうち、`XP0 Configuration files 9.0.1 rev. 171219.zip` のファイルの中身も同じく `c:\projects\sif` に解凍して展開します
 4. ライセンスファイルを `c:\projects\sif` にコピーします
+
 ディレクトリ `c:\projects\sif` に入っているファイルが以下のようになっているのを確認します。
 ```
 PS C:\projects\sif> dir

@@ -126,3 +126,28 @@ Mode                LastWriteTime         Length Name
 
 最後に `SCJ-Deploy-Sitecore-Commerce.ps1` ファイルを `C:\deploy\SIF.Sitecore.Commerce.1.0.1748` に保存をして準備は完了です。
 
+## SCJ-Deploy-Sitecore-Commerce.ps1 の変更
+
+`SCJ-Deploy-Sitecore-Commerce.ps1` に記載されているパラメーターを設定をしてください。
+
+```
+    [string]$SiteName = "xp0",	
+	[string]$SiteHostHeaderName = "sxa.storefront.com",	
+	[string]$SqlDbPrefix = $SiteName,
+```
+
+ここで BraintreeAccount の Sandbox アカウントから取得した以下の項目を入力します。
+```
+		BraintreeAccount = @{
+			MerchantId = ''
+			PublicKey = ''
+			PrivateKey = ''
+```
+
+## xConnect の停止
+
+インストール中、xConnect のインスタンスを止める必要があるため、IIS の管理画面から停止してください。
+
+## インストールスクリプトを実行
+
+

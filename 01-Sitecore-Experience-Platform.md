@@ -5,6 +5,7 @@
 今回は以下の環境で構築をします。
 
 * Windows Server 2016 Standard
+* SQL Server 2016 Service Pack 1
 * IIS 10.0
 * .NET Framework 4.6
 

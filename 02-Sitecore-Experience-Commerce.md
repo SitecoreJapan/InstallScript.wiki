@@ -124,3 +124,5 @@ Mode                LastWriteTime         Length Name
 -a----        1/27/2018   8:04 PM           7873 Sitecore.Commerce.Engine.DB.dacpac
 ```
 
+最後に `SCJ-Deploy-Sitecore-Commerce.ps1` ファイルを `C:\deploy\SIF.Sitecore.Commerce.1.0.1748` に保存をして準備は完了です。
+

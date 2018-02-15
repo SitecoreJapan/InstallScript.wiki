@@ -5,7 +5,7 @@
 今回は以下の環境で構築をします。
 
 * Windows Server 2016 Standard
-* SQL Server 2016 Service Pack 1
+* SQL Server 2016 Service Pack 1 + [SQL Server Management Studio](https://docs.microsoft.com/ja-jp/sql/ssms/download-sql-server-management-studio-ssms)
 * IIS 10.0
 * .NET Framework 4.6
 

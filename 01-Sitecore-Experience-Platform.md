@@ -21,14 +21,20 @@ Web Platform Installer をインストールした後、以下のモジュール
 * URL Rewrite 2.1
 * Web Deploy 3.6 for Hosting
 
-## Sitecore Install Framework のインストール
-
-
 ## Solr のインストール
 Solr のインストールに関しては PowerShell を利用してサービス化することができます。
 
+作業フォルダ : c:\project\solr
+コピーするファイル： [InstallSolr.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/solr/install-solr.ps1)
 
-Sitecore Experience Platform 9.0.1
+スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.2.2 のサービス設定が完了します。
+
+## Sitecore Install Framework のインストール
+
+
+
+## Sitecore Experience Platform 9.0.1 インストール準備
+
 * [Packages for XP Single](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/90/Sitecore_Experience_Platform_90_Update1.aspx)
 
 

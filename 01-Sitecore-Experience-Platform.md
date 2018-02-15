@@ -9,6 +9,8 @@
 * IIS 10.0
 * .NET Framework 4.6
 
+SQL Server 2016 SP1 に関しては、管理ツールを利用してインストール後追加設定が必要です。サーバーのプロパティから、「詳細設定」－「コンテインメント」にある項目、「包含データベースの有効化」にを True にしてください。
+
 設定の変更などで活用できる Visual Studio Code もインストールします。
 
 * [Visual Studio Code](https://code.visualstudio.com/download)
@@ -106,4 +108,8 @@ $SqlAdminPassword="pleasechangepassword"
 ```
 PS C:\projects\sif> .\InstallScript.ps1
 ```
-これでインストールが完了しました。
+これでインストール作業は完了しました。
+
+## インストール後の後処理
+
+追記する

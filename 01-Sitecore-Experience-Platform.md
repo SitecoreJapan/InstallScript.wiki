@@ -24,8 +24,8 @@ Web Platform Installer をインストールした後、以下のモジュール
 ## Solr のインストール
 Solr のインストールに関しては PowerShell を利用してサービス化することができます。
 
-作業フォルダ : c:\project\solr
-コピーするファイル： [InstallSolr.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/solr/install-solr.ps1)
+* 作業フォルダ : c:\project\solr
+* コピーするファイル： [InstallSolr.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/solr/install-solr.ps1)
 
 スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.2.2 のサービス設定が完了します。
 

@@ -1,4 +1,4 @@
-# Sitecore Experience Commerce インストール手順
+# インストール手順
 検証済みのバージョンは Sitecore Experience Commerce 9.0 Initial Release になります。
 
 ## 環境を整える

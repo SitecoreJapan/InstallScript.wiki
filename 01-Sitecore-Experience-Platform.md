@@ -28,13 +28,31 @@ Solr のインストールに関しては PowerShell を利用してサービス
 * 作業フォルダ : c:\project\solr
 * コピーするファイル： [InstallSolr.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/solr/install-solr.ps1)
 
-スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.2.2 のサービス設定が完了します。
+スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.6.2 のサービス設定が完了します。
 
 ## Sitecore Install Framework のインストール
+
+PowerShell のコンソールを開いて、Nuget のプロバイダーに SitecoreGallery を以下のように追加します
 
 ```
 Register-PSRepository -Name "SitecoreGallery" -SourceLocation "https://sitecore.myget.org/F/sc-powershell/api/v2/" -InstallationPolicy Trusted
 ```
+上記の手続きが完了していれば、以下のコマンドで Sitecore Install Framework のインストールが完了します。
+```
+Install-Module SitecoreInstallFramework
+```
+以下コマンドでインストールができていることを確認します
+```
+PS C:\Users\Sitecore> Get-Module -ListAvailable Sitecore*
+
+    Directory: C:\Program Files\WindowsPowerShell\Modules
+
+ModuleType Version    Name                                ExportedCommands
+---------- -------    ----                                ----------------
+Script     1.1.0      SitecoreFundamentals                {Get-WebFeature, Add-WebFeatureHSTS, Remove-WebFeatureHSTS...
+Script     1.1.0      SitecoreInstallFramework            {Export-WebDeployParameters, Get-SitecoreInstallExtension,...
+```
+これで準備が完了となります。
 
 ## Sitecore Experience Platform 9.0.1 インストール準備
 

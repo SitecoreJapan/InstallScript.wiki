@@ -58,9 +58,33 @@ Script     1.1.0      SitecoreInstallFramework            {Export-WebDeployParam
 パッケージを Web サイトからダウンロードします。
 * [Packages for XP Single](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/90/Sitecore_Experience_Platform_90_Update1.aspx)
 また、サンプルの Install スクリプトをダウンロードします。
+* [InstallScript.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/901/InstallScript.ps1)
+以下、ファイルを展開する場所に関しては `c:\projects\sif` を想定して記載していきます。  
+1. ダウンロードした `InstallScript.ps1` を `c:\projects\sif` にコピーします。
+2. Sitecore のパッケージを解凍して `c:\projects\sif` に展開します
+3. 展開したファイルのうち、`XP0 Configuration files 9.0.1 rev. 171219.zip` のファイルの中身も同じく `c:\projects\sif` に解凍して展開します
+4. ライセンスファイルを `c:\projects\sif` にコピーします
+ディレクトリ `c:\projects\sif` に入っているファイルが以下のようになっているのを確認します。
+```
+PS C:\projects\sif> dir
 
-以下、ファイルを展開する場所に関しては `c:\projects\sif ` を想定して記載していきます。  
+    Directory: C:\projects\sif
 
-展開
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+-a----        2/15/2018   7:39 AM           2321 InstallScript.ps1
+-a----        11/5/2017  11:05 AM          77988 license.xml
+-a----       12/22/2017   1:52 PM      273115417 Sitecore 9.0.1 rev. 171219 (OnPrem)_single.scwdp.zip
+-a----       12/22/2017   1:51 PM       30562984 Sitecore 9.0.1 rev. 171219 (OnPrem)_xp0xconnect.scwdp.zip
+-a----       12/18/2017   3:27 PM          15951 sitecore-solr.json
+-a----       12/18/2017   3:27 PM          24578 sitecore-XP0.json
+-a----       12/18/2017   3:27 PM           2572 xconnect-createcert.json
+-a----       12/18/2017   3:27 PM           5084 xconnect-solr.json
+-a----       12/18/2017   3:27 PM          31189 xconnect-xp0.json
+
+
+PS C:\projects\sif>
+```
+
 
 

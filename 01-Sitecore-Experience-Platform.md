@@ -28,7 +28,7 @@ Solr のインストールに関しては PowerShell を利用してサービス
 * 作業フォルダ : c:\project\solr
 * コピーするファイル： [InstallSolr.ps1](https://github.com/SitecoreJapan/InstallScript/blob/master/solr/install-solr.ps1)
 
-スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.6.2 のサービス設定が完了します。
+スクリプトを上記のフォルダにコピーをして、実行することで Solr 6.6.2 のサービス設定が完了します。なお、keytool.exe でエラーが出る場合は、Java の Home パスが設定されていない可能性があります。環境設定で Path に追加するので利用できます。
 
 ## Sitecore Install Framework のインストール
 
@@ -85,6 +85,19 @@ Mode                LastWriteTime         Length Name
 
 PS C:\projects\sif>
 ```
-
+続いて、InstallScript.ps1 を環境に合わせてセットアップします。
+```
+$prefix = "xp0"
+$PSScriptRoot = "C:\Projects\sif"
+$XConnectCollectionService = "$prefix.xconnect"
+$sitecoreSiteName = "$prefix.sc"
+$SolrUrl = "https://localhost:8983/solr"
+$SolrRoot = "C:\solr\solr-6.6.2"
+$SolrService = "Solr-6.6.2"
+$SqlServer = "."
+$SqlAdminUser = "sa"
+$SqlAdminPassword="pleasechangepassword"
+```
+インスタンス名の変更をする必要がない場合は、上記の `$SqlAdminPassword` だけ変更するだけでインストールを実行できます。
 
 

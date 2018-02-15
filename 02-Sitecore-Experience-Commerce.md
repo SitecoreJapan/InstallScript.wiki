@@ -59,7 +59,7 @@ Mode                LastWriteTime         Length Name
 Sitecore Commerce Engine Connect を設定するための証明書を作成します。
 
 ```
-New-SelfSignedCertificate -certstorelocation cert:\localmachine\my -dnsname “sxc9.engineconnect”
+New-SelfSignedCertificate -certstorelocation cert:\localmachine\my -dnsname “xp0.engineconnect”
 ```
 
 上記のコマンドを実行すると表示される Thumbprint を利用して、以下のファイルを作成します。

@@ -31,9 +31,7 @@ Solr のインストールに関しては PowerShell を利用してサービス
 
 ## Sitecore Install Framework のインストール
 
-> Register-PSRepository -Name "SitecoreGallery" -SourceLocation "https://sitecore.myget.org/F/sc-powershell/api/v2/" -InstallationPolicy Trusted
-
-`> Register-PSRepository -Name "SitecoreGallery" -SourceLocation "https://sitecore.myget.org/F/sc-powershell/api/v2/" -InstallationPolicy Trusted`
+`Register-PSRepository -Name "SitecoreGallery" -SourceLocation "https://sitecore.myget.org/F/sc-powershell/api/v2/" -InstallationPolicy Trusted`
 
 ## Sitecore Experience Platform 9.0.1 インストール準備
 

@@ -16,8 +16,9 @@
 
 今回、インストールをするセットは `c:\deploy` のフォルダを作成して展開していきます。まず、Sitecore Experience Commerce 9.0 Initial Release のページから、Packages for On Premises 2018.01-2.0.254 のファイルをダウンロードして、c:\deploy フォルダに展開します。
 
-```
+
 ファイルの一覧
+
 ```
 以下のファイルを `c:\deploy\assets` フォルダにダウンロードします。
 * [Sitecore Powershell Extensions 4.7.2](https://marketplace.sitecore.net/en/Modules/Sitecore_PowerShell_console.aspx)

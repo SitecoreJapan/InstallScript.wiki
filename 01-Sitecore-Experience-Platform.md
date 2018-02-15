@@ -1,5 +1,5 @@
 # インストール手順
-検証済みのバージョンは 9.0 update ( 9.0.1 ) になります。
+検証済みのバージョンは 9.0 update 1 ( 9.0.1 ) になります。
 
 ## 環境を整える
 今回は以下の環境で構築をします。
@@ -54,8 +54,13 @@ Script     1.1.0      SitecoreInstallFramework            {Export-WebDeployParam
 ```
 これで準備が完了となります。
 
-## Sitecore Experience Platform 9.0.1 インストール準備
-
+## Sitecore Experience Platform 9.0.1
+パッケージを Web サイトからダウンロードします。
 * [Packages for XP Single](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/90/Sitecore_Experience_Platform_90_Update1.aspx)
+また、サンプルの Install スクリプトをダウンロードします。
+
+以下、ファイルを展開する場所に関しては `c:\projects\sif ` を想定して記載していきます。  
+
+展開
 
 

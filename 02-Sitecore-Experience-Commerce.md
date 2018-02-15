@@ -50,13 +50,30 @@ Mode                LastWriteTime         Length Name
 
 * Nuget Gallary - [MSBuild.Microsoft.VisualStudio.Web.targets 14.0.0.3](https://www.nuget.org/packages/MSBuild.Microsoft.VisualStudio.Web.targets/) 
 
-Manual download からファイルをダウンロードしたファイル msbuild.microsoft.visualstudio.web.targets.14.0.0.3.nupkg の拡張子 nupkg を zip に変更することで、解凍が可能となります。解凍たフォルダの `tools\VSToolsPath\Web` の中に、 `Microsoft.Web.XmlTransform.dll` があります。この際、ファイルのプロパティを開き、ブロックされている場合は解除する形で準備は完了しました。
+上記のページの Manual download からファイルをダウンロードしたファイル msbuild.microsoft.visualstudio.web.targets.14.0.0.3.nupkg の拡張子 nupkg を zip に変更することで、解凍が可能となります。解凍したフォルダの `tools\VSToolsPath\Web` の中に、 `Microsoft.Web.XmlTransform.dll` のファイルが見つかります。このファイルも、`c:\deploy\assets` のフォルダにコピーをします。
+
+なお、このファイルのプロパティを開いて、ブロックされている場合は解除する形でファイルを使うことができるようになります。。
+
+## 証明書の作成
+
+Sitecore Commerce Engine Connect を設定するための証明書を作成します。
+
+```
+New-SelfSignedCertificate -certstorelocation cert:\localmachine\my -dnsname “sxc9.engineconnect”
+```
+
+上記のコマンドを実行すると表示される Thumbprint を利用して、以下のファイルを作成します。
+
+```
+Export-Certificate -Cert cert:\localMachine\my\ {Thumbprint} -FilePath ‘C:\deploy\assets\EngineConnect.crt’
+```
 
 ## ファイルの展開
 
-すでに展開している `c:\deploy` の中にある以下のファイルを解凍します。解凍することで、3 つのフォルダが  `c:\deploy` に増えます。
+すでに展開している `c:\deploy` の中にある以下のファイルを解凍します。解凍することで、3 つのフォルダが  `c:\deploy` に作成されます。
 
 * SIF.Sitecore.Commerce.1.0.1748.zip
 * Sitecore.Commerce.Engine.SDK.2.0.1922.zip
 * Sitecore.BizFX.1.0.572.zip
+
 

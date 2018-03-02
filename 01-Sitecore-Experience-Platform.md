@@ -112,4 +112,11 @@ PS C:\projects\sif> .\InstallScript.ps1
 
 ## インストール後の後処理
 
-追記する
+インストールが完了したあと、以下のステップを実施してください。
+
+* 日本語リソースのインポート
+* インデックスの再構築
+* Core / Master データベースのリンクデータの Rebuild
+* Marketing Difinision の Deploy 
+
+以上でインストールは完了となります。
